@@ -1,0 +1,4 @@
+Entry verified locally (run 13:02 WIB 26 Nov 2026):
+- python3 main.py run 2x, output byte-identical
+- sha256 /output/entry.txt: 81033a229391eb2cd7136f44003fc035cde3c86c560ab2ac987285412f4e260c
+- text (138 chars, 1 line, <=180): Stapler, c. 2019. Steel and plastic, ritually jammed. Donated by the Accounts Department, whose priests fed it daily and feared it always.
